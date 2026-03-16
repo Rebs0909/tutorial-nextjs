@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Instalacion</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Instalacion</h1>
+</header>
+
+<div class="container">
+
+<div class="content">
+<p>
+
+<strong>¿Para Next.js se precisa instalación?</strong><br><br>
+
+Sí, para poder utilizar Next.js es necesario realizar una instalación previa de algunas herramientas que permiten crear y ejecutar aplicaciones desarrolladas con este framework.<br><br>
+
+Next.js no se instala como un programa independiente en el sistema operativo. En su lugar, funciona dentro de un entorno de desarrollo basado en <strong>Node.js</strong>, que permite ejecutar código JavaScript fuera del navegador.<br><br>
+
+Al instalar Node.js también se instala automáticamente <strong>npm (Node Package Manager)</strong>, que es el gestor de paquetes utilizado para descargar e instalar las dependencias necesarias para los proyectos.<br><br>
+
+Una vez instalado Node.js, es posible crear aplicaciones Next.js utilizando la herramienta <strong>create-next-app</strong>, que genera automáticamente la estructura básica de un proyecto Next.js.<br><br>
+
+Por lo tanto, aunque Next.js no se instala directamente como una aplicación independiente, sí es necesario instalar previamente Node.js y utilizar herramientas que permitan crear y ejecutar proyectos basados en este framework.
+
+</p>
+<p>
+<strong>¿Qué pasos hay que realizar para realizar la instalación?</strong><br><br>
+</p>
+
+<p>
+
+
+
+Para instalar y comenzar a trabajar con Next.js es necesario seguir una serie de pasos que permiten preparar el entorno de desarrollo y crear un proyecto básico.<br><br>
+
+<strong>1. Instalar Node.js</strong><br>
+El primer paso consiste en descargar e instalar Node.js desde su página oficial. Node.js es necesario porque permite ejecutar aplicaciones JavaScript fuera del navegador y gestionar las dependencias del proyecto.<br><br>
+
+<strong>2. Verificar la instalación</strong><br>
+Después de instalar Node.js es recomendable comprobar que la instalación se realizó correctamente utilizando la terminal o consola de comandos. Para ello se pueden utilizar los comandos <strong>node -v</strong> y <strong>npm -v</strong>, los cuales muestran las versiones instaladas.<br><br>
+
+<strong>3. Crear un proyecto Next.js</strong><br>
+Una vez que Node.js está instalado, se puede crear un nuevo proyecto Next.js utilizando el comando <strong>npx create-next-app@latest nombre-del-proyecto</strong>. Este comando genera automáticamente la estructura básica del proyecto.<br><br>
+
+<strong>4. Acceder a la carpeta del proyecto</strong><br>
+Después de crear el proyecto es necesario acceder a la carpeta del mismo utilizando el comando <strong>cd nombre-del-proyecto</strong>.<br><br>
+
+<strong>5. Ejecutar el servidor de desarrollo</strong><br>
+Finalmente, se puede iniciar la aplicación utilizando el comando <strong>npm run dev</strong>. Esto iniciará el servidor de desarrollo y permitirá visualizar la aplicación en el navegador mediante la dirección <strong>http://localhost:3000</strong>.
+
+</p>
+
+<p><br>
+<strong>    - - A continuación se mostrará el proceso de instalación - -</strong><br><br>
+    - Abrir el navegador web.<br>
+    - Acceder al sitio oficial de Node.js:<br>
+    - https://nodejs.org<br>
+    - Descargar la versión LTS (Long Term Support) recomendada.<br>
+    - Ejecutar el archivo descargado.<br>
+    - Seguir los pasos del asistente de instalación.<br>
+    - Finalizar la instalación.<br><br>
+Cuando se instala Node.js también se instala automáticamente npm (Node Package Manager), que es el gestor de paquetes utilizado para instalar dependencias.
+</p>
+
+<img src="img/pagina2img1.png" alt="descarga de Node.js">
+
+<p>
+Para la instalación de Next.js se utiliza el gestor de paquetes npm, para ello debemos comenzar abriendo una terminal en la cual ejecutaremos el comando “npx create-next-app@latest”
+</p>
+
+<img src="img/pagina2img2.png" alt="configurando un entorno">
+
+
+<p>
+    Para este caso se utilizó la configuración predeterminada: 
+</p>
+
+<img src="img/pagina2img3.png" alt="configuracion predeterminada">
+
+<p> 
+    Una vez que se completa el comando de instalación, Next.js crea la estructura de carpetas para trabajar en ellas, y poder dar forma al proyecto:
+</p>
+
+<img src="img/pagina2img4.png" alt="configuracion predeterminada">
+
+<p>
+    
+Posteriormente a ello, ya podemos ejecutar e iniciar la vista del proyecto desde el navegador de manera local, para ello usaremos el comando “npm run dev”
+
+</p>
+
+
+<img src="img/pagina2img5.png" alt="iniciar vista del proyecto ">
+
+<p>
+    Al usar este comando, se iniciará de manera local un servidor para poder observar lo cambios en tiempo real del proyecto, para poder acceder a él, desde un navegador debemos acceder a: http://localhost:3000; una vez dentro de esta dirección, podremos observar la vista inicial con la configuración por default del proyecto, lo cual se verá similar a la siguiente imagen.
+</p>
+
+<img src="img/pagina2img6.png" alt="Iniciar servidor local">
+
+<p>
+     
+Una vez con esto, podemos continuar con la edición del proyecto y comenzar a trabajar con él. Sin embargo, antes de continuar con la edición y formato del proyecto, para configurar el entorno de manera correcta, aún debemos asegurarnos de tener instalado Tailwind, así que realizamos lo siguiente desde la terminal. 
+Para evitar problema de instalación, primero vamos a detener el servidor con el comando “ctrl + c” una vez detenido, vamos a ejecutar el siguiente comando npm install @tailwindcss/postcc tailwindcss
+
+</p>
+
+<img src="img/pagina2img7.png" alt="tailwind">
+
+
+<p>
+<br>
+<br>
+<strong>¿Versiones necesarias?</strong><br><br>
+<br>
+Para poder utilizar Next.js correctamente es necesario contar con versiones compatibles de las herramientas utilizadas en el entorno de desarrollo.<br><br>
+
+Actualmente se recomienda utilizar una versión reciente de <strong>Node.js</strong>, preferiblemente la versión <strong>LTS (Long Term Support)</strong>, ya que es la versión más estable y con soporte a largo plazo.<br><br>
+
+Next.js también utiliza <strong>npm</strong> o gestores de paquetes similares como <strong>yarn</strong> o <strong>pnpm</strong> para instalar las dependencias del proyecto.<br><br>
+
+Además, Next.js funciona sobre la biblioteca <strong>React</strong>, por lo que durante la creación del proyecto se instalarán automáticamente las versiones compatibles de React y otras dependencias necesarias.
+
+</p>
+<br>
+<br>
+<strong>¿Rutas para tener en cuenta?</strong><br><br>
+<br>
+Durante la instalación de Next.js no es necesario configurar rutas especiales dentro del sistema operativo. Sin embargo, es importante tener en cuenta algunas rutas dentro del propio proyecto.<br><br>
+
+Cuando se crea una aplicación Next.js, se genera una estructura de carpetas que organiza el proyecto. Algunas de las rutas más importantes son:<br><br>
+
+<strong>/app</strong><br>
+Contiene las páginas y componentes principales de la aplicación.<br><br>
+
+<strong>/public</strong><br>
+Se utiliza para almacenar archivos estáticos como imágenes, iconos o fuentes.<br><br>
+
+<strong>/node_modules</strong><br>
+Contiene todas las dependencias instaladas del proyecto.<br><br>
+
+Además, el proyecto se ejecuta localmente mediante la ruta <strong>http://localhost:3000</strong>, que permite visualizar la aplicación en el navegador durante el desarrollo.
+
+</p>
+<br>
+<br>
+<strong>¿Variables de entorno?</strong><br><br>
+<br>
+Next.js permite utilizar variables de entorno para almacenar información de configuración que puede cambiar dependiendo del entorno de ejecución.<br><br>
+
+Estas variables suelen almacenarse en archivos llamados <strong>.env</strong>, <strong>.env.local</strong> o <strong>.env.production</strong> dentro del proyecto.<br><br>
+
+Las variables de entorno se utilizan comúnmente para guardar datos como claves de API, direcciones de servidores o configuraciones específicas del proyecto.<br><br>
+
+En Next.js, las variables que deben ser accesibles desde el navegador deben comenzar con el prefijo <strong>NEXT_PUBLIC_</strong>.
+
+</p>
+<br>
+<br>
+<strong>¿Necesita base de datos?</strong><br><br>
+<br>
+
+Next.js no requiere obligatoriamente una base de datos para funcionar. Es posible crear aplicaciones sencillas o sitios web estáticos sin necesidad de utilizar una base de datos.<br><br>
+
+Sin embargo, en aplicaciones más complejas es común utilizar una base de datos para almacenar información como usuarios, productos o contenido dinámico.<br><br>
+
+Next.js puede integrarse fácilmente con diferentes sistemas de bases de datos como <strong>MongoDB</strong>, <strong>MySQL</strong> o <strong>PostgreSQL</strong>, dependiendo de las necesidades del proyecto.
+<br>
+<br>.
+</p>
+<div class="buttons">
+
+<a href="index.html">Menú</a>
+<a href="pagina3.html">Siguiente</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

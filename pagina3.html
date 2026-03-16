@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Primeros pasos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Primeros pasos</h1>
+</header>
+
+<div class="container">
+
+<div class="content">
+
+<p>Ahora que tenemos de forma amplia instalado lo necesario para poder iniciar la edición del proyecto sin mayor inconveniente, por lo que procedemos a abrir el editor de código de preferencia (Para este caso VSC Windows) para familiarizarnos con el esquema de archivos, para hacer esto vamos a acceder a nuestra carpeta del proyecto y ejecutar el editor desde la terminal de la siguiente manera:<br><br>
+Usamos el comando “CD (nombre del proyecto)” para ubicar la carpeta raíz:
+</p>
+
+<img src="img/pagina3img1.png" alt="Ubicar proyecto">
+
+<p>
+    Posteriormente, escribimos el comando “code .” al hacer esto se abrirá nuestro editor con la ubicación del proyecto ya seleccionada y podemos comenzar a editar y personalizar nuestro sitio.
+</p>
+
+<img src="img/pagina3img2.png" alt="Abrir proyecto">
+
+<p>
+    Una vez dentro del editor de código, es importante organizar nuestra carpeta raíz y todas las subcarpetas que utilizaremos para nuestro proyecto, determinaremos las carpetas, los nombres y los documentos relevantes. 
+<br>
+Dentro de nuestra carpeta raíz (app) encontraremos un documento importante llamado “page.tsx” el cual representa nuestra página principal “home” que es la primera página que vemos al acceder al sitio, al abrirlo en nuestro editor notaremos que cuenta con una configuración predeterminada que nos permite visualizar información del sitio, pero que tendremos que editar para poder personalizarlo.
+
+</p>
+
+
+<img src="img/pagina3img3.png" alt="paginaprincipal">
+
+<p>
+    Aquí podemos borrar todo el código o editar aquellas partes que pudieran servirnos, sin embargo para mantener buenas prácticas y evitar errores, borraremos todo el código e iniciaremos redactando unas líneas importantes para configurar nuestro documento page.tsx.<br><br>
+Usaremos la línea:<br>
+export default function Home() {<br>
+return(<br><br>
+esto lo usamos porque el comando export nos permite que Next pueda ver nuestra página y ser utilizada por otros archivos del proyecto y mostrarla en el navegador, sin esta línea no nos lo permitiría.<br>
+Default, nos indica que es la función principal del archivo, es lo que nos mostrará el navegador cuando entramos a la URL que corresponde<br>
+Y el comando function home(): lo utilizamos para definir el nombre de la función, por convención en Next, la página principal se llama Home, por ello, al ser nuestra página principal, le daremos este nombre.
+</p>
+
+
+<img src="img/pagina3img4.png" alt="function">
+
+<p>
+    Posteriormente, empezaremos a dar forma a nuestro sitio web, para ello haremos un encabezado con el nombre de nuestro sitio y algunos subtítulos que permitan dar detalles generales y bienvenida al sitio. Esto se verá de la siguiente manera: 
+</p>
+
+<img src="img/pagina3img5.png" alt="Encabezado">
+
+<p>
+    Para brindar más detalle de esta sección lo podemos mostrar de la siguiente forma:<br><br>
+HEADER: Contenedor principal del encabezado, donde definimos mediante className los estilos<br>
+-mb-24: Margen inferior grande para separar el título de los artículos.<br>
+-text-center: Centra todo el texto interior.<br>
+-border-b: Dibuja una línea sutil abajo para dar estructura.<br>
+-border-slate-100: Color muy claro para la línea del borde<br>
+-pb-16: Espacio interno (padding) entre el texto y la línea del borde.<br><br>
+Esto afectará a todo lo que coloquemos después de estas líneas y se encuentre dentro de &lt;header&gt;&lt;/header&gt;<br><br>
+A lo largo de nuestro código encontraremos varias de estas instrucciones repetidas, ya que sirven para dar formato al texto y a la estructura de nuestro sitio, por lo que para hacer más eficiente el detalle del proceso y no resultar repetitivos, trataremos de explicarlos a detalle en esta primera parte para poder obviarlos en las siguientes secciones.<br><br>
+Para la siguiente línea, definimos nuestro sobretítulo, para darle una experiencia más estética y actualizada, para ello tenemos:
+</p>
+
+<img src="img/pagina3img6.png" alt="sobretitulo">
+
+<p>
+    - text-black font-bold: Texto negro y negrita.<br>
+- tracking-widest: Separa mucho las letras<br>
+- uppercase: Pone todo en mayúsculas automáticamente.<br>
+- text-xl: Tamaño de fuente un poco más grande que el normal.<br>
+- &lt;span&gt;&lt;/span&gt;: Una etiqueta de html que nos permite darle un formato específico a lo que se encuentre dentro de la etiqueta sin afectar lo demás de la agrupación y además no nos da un salto de línea.<br><br>
+Posteriormente tenemos la línea de nuestro título, para la cual tenemos:
+</p>
+<img src="img/pagina3img7.png" alt="sobretitulo2">
+
+<p>
+    TÍTULO PRINCIPAL &lt;h1&gt;&lt;/h1&gt;:<br>
+- text-6xl: Tamaño de letra gigante<br>
+- font-black: letra negrita de mayor grosor<br>
+- tracking-tighter: Junta las letras.<br>
+- text-slate-950: Un color casi negro, pero más suave y cómodo para la vista.<br>
+-Aquí podemos ver un ejemplo más claro del uso de &lt;span&gt;, se le da un formato diferente al “.”, donde se le configura con un color azul y aunque está en la misma línea de texto que Ociosos, el punto será lo único de color azul, dándonos un resultado en página así:
+</p>
+
+<img src="img/pagina3img8.png" alt="sobretitulo3">
+
+<p>
+    Y esto solo se usa para fines estéticos en el diseño de nuestro sitio.<br><br>
+Por último, en esta sección, tenemos una línea de párrafo para darle una última entrada o slogan al encabezado que permita darle un toque más estético y personalizado, estas líneas se ven así:
+</p>
+
+<img src="img/pagina3img9.png" alt="sobretitulo4">
+
+<p>
+    De igual manera, explicamos a detalle que significa lo utilizado:<br>
+- text-gray-500: Color gris para diferenciarlo del título principal.<br>
+- text-xl: Tamaño de letra cómodo para leer.<br>
+- leading-relaxed: Aumenta el espacio entre líneas.<br>
+- max-w-xl mx-auto: Limita el ancho del texto y lo centra.<br><br>
+De manera final nos da este resultado:
+</p>
+
+<img src="img/pagina3img10.png" alt="sobretitulo5">
+
+
+<div class="buttons">
+
+<a href="index.html">Menú</a>
+<a href="pagina4.html">Siguiente</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

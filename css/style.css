@@ -1,0 +1,87 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+}
+
+/* encabezado */
+
+header{
+    background:#1cb47a;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* contenedor principal */
+
+.container{
+    width:80%;
+    max-width:900px;
+    margin:auto;
+    margin-top:40px;
+}
+
+/* contenido */
+
+.content{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* imagenes */
+
+img{
+    max-width:100%;
+    margin-top:20px;
+    border-radius:8px;
+}
+
+/* botones */
+
+.buttons{
+    margin-top:30px;
+}
+
+.buttons a{
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 18px;
+    border-radius:6px;
+    margin-right:10px;
+}
+
+.buttons a:hover{
+    background:#1e4fc4;
+}
+
+/* menu principal */
+
+.menu{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card a{
+    text-decoration:none;
+    color:#2563eb;
+    font-size:18px;
+    font-weight:bold;
+}
+.team{
+    margin-top:40px;
+    text-align:center;
+    color:#dd4242;
+}

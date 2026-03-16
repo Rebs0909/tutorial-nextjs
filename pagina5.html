@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Explicación del funcionamiento del framework</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Explicación del funcionamiento del framework</h1>
+</header>
+
+<div class="container">
+
+<div class="content">
+
+
+    <p>
+
+<strong>¿Actúa sobre páginas, ficheros o secciones?</strong><br><br>
+
+Next.js organiza las aplicaciones principalmente a través de <strong>páginas y componentes</strong>. Cada página corresponde a una ruta dentro de la aplicación web.<br><br>
+
+En versiones modernas de Next.js, las páginas se definen dentro de la carpeta <strong>/app</strong>. Cada carpeta dentro de esta estructura puede representar una ruta del sitio web.<br><br>
+
+Por ejemplo, si se crea un archivo llamado <strong>page.js</strong> dentro de la carpeta <strong>/app/about</strong>, automáticamente se generará la ruta <strong>/about</strong> dentro de la aplicación.<br><br>
+
+Este sistema se conoce como <strong>file-based routing</strong>, lo que significa que las rutas del sitio se generan automáticamente a partir de la estructura de archivos del proyecto.<br><br>
+
+Además de las páginas, Next.js también utiliza <strong>componentes</strong>, que son secciones reutilizables de la interfaz. Estos componentes pueden incluir encabezados, menús, formularios o cualquier otro elemento de la aplicación.
+
+</p>
+
+
+<p>
+
+<strong>¿Cómo se editan o modifican los ficheros que actúan en el framework?</strong><br><br>
+
+Los archivos de un proyecto Next.js se pueden editar utilizando un editor de código como <strong>Visual Studio Code</strong>.<br><br>
+
+Los desarrolladores modifican principalmente los archivos dentro de la carpeta <strong>/app</strong>, donde se encuentran las páginas y componentes de la aplicación.<br><br>
+
+Cada archivo suele estar escrito en <strong>JavaScript</strong> o <strong>TypeScript</strong> y utiliza la sintaxis de <strong>React</strong> para construir la interfaz de usuario.<br><br>
+
+Cuando se realiza un cambio en alguno de los archivos del proyecto, Next.js actualiza automáticamente la aplicación en el navegador gracias a una funcionalidad llamada <strong>Hot Reloading</strong>. Esto permite ver los cambios en tiempo real sin necesidad de reiniciar el servidor de desarrollo.
+
+</p>
+
+
+<p>
+
+<strong>¿Cómo se referencian los ficheros creados desde otras aplicaciones (si es el caso)?</strong><br><br>
+
+Dentro de un proyecto Next.js, los archivos se referencian principalmente mediante <strong>importaciones de módulos</strong> de JavaScript.<br><br>
+
+Por ejemplo, si se crea un componente en un archivo separado, este puede utilizarse en otra parte de la aplicación utilizando la instrucción <strong>import</strong>.<br><br>
+
+Esto permite reutilizar componentes en distintas páginas o secciones de la aplicación.<br><br>
+
+Además, Next.js proporciona herramientas como el componente <strong>Link</strong> para navegar entre páginas internas de la aplicación sin recargar completamente el sitio web.<br><br>
+
+En el caso de que la aplicación necesite comunicarse con otros sistemas o aplicaciones externas, se pueden utilizar <strong>API Routes</strong> o realizar solicitudes HTTP a servicios externos mediante APIs.
+
+
+</p>
+
+
+<div class="buttons">
+
+<a href="index.html">Menú</a>
+<a href="pagina6.html">Siguiente</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Utilización del framework</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Utilización del framework</h1>
+</header>
+
+<div class="container">
+
+<div class="content">
+
+<p>
+    Una vez colocado el encabezado, decidimos colocar un banner o imagen principal para darle más estilo a nuestro sitio, esto nos lleva a la siguiente parte importante, debemos guardar la imagen en la carpeta public que se encontrará dentro de nuestra carpeta raíz del proyecto, para poder referenciarla en nuestro bloque de código, de igual manera veremos más adelante que las imágenes utilizadas estarán guardadas dentro de la misma carpeta.
+</p>
+
+<img src="img/pagina4img1.png" alt="Archivos">
+
+<p>
+    Para poder tener nuestro banner principal, redactamos lo siguiente:
+</p>
+
+<img src="img/pagina4img2.png" alt="Archivos">
+
+<p>
+    Aquí podemos observar el uso de section para incluir este bloque dentro del código completo, pero detallarlo de forma individual.<br><br>
+Utilizamos el comando id="" para poder identificar de manera correcta esta sección de la página, lo que nos servirá más adelante para poder hacer menús especiales y de forma similar a los bloques anteriores, se utiliza className="" Para poder definir las características generales del banner que utilizamos.<br><br>
+Posteriormente viene el apartado Image, esto es importante porque este bloque de líneas de código nos será de mucha utilidad para anexar imágenes en diferentes partes del sitio, por lo que lo desglosaremos.<br>
+      - src="/Ociosos.png": Ruta del archivo a utilizar, en este caso dentro de la carpeta public, debe corresponder el nombre de forma exacta.<br>
+      - alt: Descripción para Google y para personas que usan lectores de pantalla, esta sección nos permite dar accesibilidad a todo usuario, se puede redactar con mayor detalle.<br>
+      - fill: lo usamos para que la imagen cubra toda la sección posible en pantalla<br>
+      - className="object-cover": Este comando nos ayuda a mantener la imagen de una manera en que no se deforme por el ajuste a las pantallas y siempre pueda verse de la mejor manera posible.<br>
+      - transition-transform duration-700: Prepara a la imagen para que cualquier movimiento (como el zoom) sea suave y dure 0.7 segundos.<br>
+      - hover:scale-105: Efecto interactivo; cuando el usuario pone el ratón encima la imagen hace un pequeño aumento, esto con fines estéticos.<br>
+      - priority: Le brindamos prioridad de carga al navegador, ya que es el banner principal y queremos que sea llamativo y presentación al entrar.<br><br>
+Al haber realizado esto, debemos agregar una línea importante al inicio de nuestro código, la línea import Image from "next/image", un componente de Next.js que nos ayuda a comprimir las imágenes y adaptarlas de forma automática.
+</p>
+<img src="img/pagina4img3.png" alt="Archivos">
+
+<p>
+    Ahora, una vez teniendo la parte de entrada de nuestra página, debemos estructurar el contenido, para ello debemos hacer algunas configuraciones extras en nuestra organización de carpetas y archivos. 
+Debido a que manejaremos diversos posts en nuestro sitio, primero ubicaremos una carpeta donde podremos hacer las diversas entradas, mismas que a la vez puedan referenciarse por nuestra página principal. 
+Para ello, dentro de la carpeta raíz creamos la carpeta lib y dentro de ella creamos un archivo nuevo que lleva por nombre posts.ts
+
+</p>
+<img src="img/pagina4img4.png" alt="Archivos">
+
+
+<p>
+    Una vez creado podemos empezar a editar nuestras entradas que posteriormente referenciaremos en nuestro documento principal.<br><br>
+Aquí mostraremos la estructura principal de una de las entradas, ya que las mismas se repetirán constantemente en las entradas subsecuentes.
+</p>
+
+<img src="img/pagina4img5.png" alt="Archivos">
+
+<p>
+    Podemos observar que similar al archivo principal, este lo definimos como export const posts = [], esto nos permite que este archivo pueda ser llamado por otros archivos, lo que nos será útil para permitir que nuestro archivo home pueda referenciarlo y utilizarlo, de igual manera nombramos este documento como posts y al abrir corchetes definimos que usaremos una lista con muchos artículos.<br><br>
+Después pasamos a configurar el formato para cada entrada del post, por eso usaremos las llaves para indicar que es un objeto y dentro colocaremos las propiedades, las cuales son:<br>
+-id: este punto es importante, ya que nos permite darle una etiqueta a cada post y nos facilitará referenciarlo y además identificarlo, es importante que use números para poder facilitar el proceso.<br>
+-Titulo, Resumen, Contenido: aquí definimos lo que irá dentro de cada uno, en la sección contenido, se presentará en página lo que esté indicado si no hubiera nada en el apartado secciones<br>
+-Fecha: aquí definimos la fecha de entrada del post, para nuestro proyecto es mejor colocarlo en este formato YYYY-MM-DD, con números, lo que nos permitirá más tarde que se autoordenen cronológicamente.<br>
+-Secciones: Aquí básicamente detallaremos el contenido de cada post, definimos por secciones el tipo, en el valor irá el contenido y para las imágenes, se define la ruta donde podremos encontrar la imagen, la cual como hemos visto estará dentro de public y para mejor organización el formato será post1 para imagen principal y postx_x para las imágenes intercaladas.<br><br>
+Ahora bien, antes de finalizar la estructura en el archivo home, realizaremos la configuración para tener una estructura dinámica que nos permita referenciar los posts de manera más sencilla y que cada posts tenga definida la estructura y estética deseada.<br><br>
+Para ello debemos crear la ruta, dentro de nuestra carpeta principal de la página, creamos una nueva carpeta, en este caso con el nombre blog para identificarla y dentro de esta, otra carpeta con nombre [id], es importante que sean corchetes ya que esto lo identifica como rutas dinámicas y dentro de esta última carpeta crearemos un nuevo archivo, el cual será page.tsx donde configuraremos la estructura a continuación.
+</p>
+
+<img src="img/pagina4img6.png" alt="Archivos">
+
+<p>
+    A continuación colocaremos la estructura con los comentarios de la misma:<br><br>
+Configuramos los metadatos de los posts para que se actualicen y se muestren según en qué post nos encontramos.
+</p>
+
+<img src="img/pagina4img7.png" alt="Archivos">
+
+<p>
+    Una vez configurados los metadatos, organicemos la lógica que nos permita encontrar y preparar los datos. 
+</p>
+<img src="img/pagina4img8.png" alt="Archivos">
+
+
+<p>
+    Una vez hecho esto, colocamos y empezamos a diseñar la parte estética de cada entrada (post)
+Iniciamos generando una flecha que nos permita volver al menú inicial. 
+
+</p>
+
+<img src="img/pagina4img9.png" alt="Archivos">
+<p>
+    Continuamos realizando el encabezado de los posts
+</p>
+<img src="img/pagina4img10.png" alt="Archivos">
+
+<p>
+    Colocamos una imagen principal o de encabezado para brindarle mayor interacción al post: 
+</p>
+<img src="img/pagina4img11.png" alt="Archivos">
+
+<p>
+    Realizamos el formato para poder intercalar texto e imágenes de acuerdo a lo que indique el contenido que editamos en el archivo de posts 
+</p>
+<img src="img/pagina4img12.png" alt="Archivos">
+<p>
+    Y finalizamos con la opción de poner una galería de imágenes en caso de poder necesitarse y el footer o pie de página para darle un toque más profesional.
+</p>
+<img src="img/pagina4img13.png" alt="Archivos">
+<p>
+    Una vez definido esta estructura, dependiendo del editor, es posible que genere automáticamente los import necesarios para que funcione correctamente cada línea, sin embargo, vamos a desglosarlos para evitar errores, importante tomar en cuenta que estos irán en la parte inicial del código para que funcione correctamente. 
+</p>
+<img src="img/pagina4img14.png" alt="Archivos">
+<p>
+    Una vez teniendo esta estructura, podemos volver a la página principal home, en ella vamos a realizar la organización estructural para poder hacer el enlace de cada una de las entradas de los posts, que irán después de nuestros encabezados. 
+</p>
+<img src="img/pagina4img15.png" alt="Archivos">
+<img src="img/pagina4img16.png" alt="Archivos">
+<img src="img/pagina4img17.png" alt="Archivos">
+<p>
+    Ahora construimos una pequeña sección de suscribirse para darle mayor estilo y seriedad al proyecto:
+</p>
+<img src="img/pagina4img18.png" alt="Archivos">
+<p>
+    Posterior a ello agregamos también un pie de página con íconos a redes sociales y enlaces, en este caso solo redireccionan a la página de la red social, además se agrega un copyright para darle seriedad al proyecto. 
+</p>
+<img src="img/pagina4img19.png" alt="Archivos">
+<p>
+    Una vez teniendo la estructura principal añadimos una barra de navegación que  se quede fija durante la navegación de la página home, para brindar una función de botones que nos permitan una navegación más simple, además de darle un toque estético. 
+</p>
+<img src="img/pagina4img20.png" alt="Archivos">
+<img src="img/pagina4img21.png" alt="Archivos">
+<p>
+    Una vez hecho esto, colocamos los imports para asegurarnos que no falte ninguno y tengamos buen funcionamiento de la página
+</p>
+<img src="img/pagina4img22.png" alt="Archivos">
+<p>
+    Por último, configuramos el botón especial que aparece en el footer de nuestra página principal y sirve para darle un toque adicional, aunque de momento no cuenta con una función real, sí permite click para interactuar con él. 
+</p>
+<img src="img/pagina4img23.png" alt="Archivos">
+<p>
+    
+Con esto ya casi hemos finalizado, ahora solo nos es necesario editar el archivo layout y globals, desde donde podemos editar colores y la barra superior de accesos directos a la misma, lo cual explicamos a continuación. 
+
+</p>
+<img src="img/pagina4img24.png" alt="Archivos">
+<img src="img/pagina4img25.png" alt="Archivos">
+<p>
+    Y por último compartimos la configuración globals para que nos permitiera generar el efecto del rayo en el botón especial (visible desde navegador PC) y quitamos las restricciones que traen por default para que nos permita cambiar los colores y formatos desde las líneas de código que ya hemos visto antes. 
+</p>
+<img src="img/pagina4img26.png" alt="Archivos">
+<p>
+    Una vez que el código funciona y el sitio es navegable, debemos compartirlo, para este proceso se utilizó Github + Vercel, para poder subirlo a red y así poderse compartir.<br><br>
+Una vez compilado y creado el repositorio correctamente en ambos, Vercel nos permite ver el sitio desde línea, con ello tenemos el siguiente enlace:<br><br>
+https://ociosos.vercel.app
+</p>
+
+
+
+
+
+
+
+
+
+<div class="buttons">
+
+<a href="index.html">Menú</a>
+<a href="pagina5.html">Siguiente</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
